@@ -1,4 +1,5 @@
 ## Installing gFTL
+## "Linking" to gFTL
 
 ## Simple examples
 
