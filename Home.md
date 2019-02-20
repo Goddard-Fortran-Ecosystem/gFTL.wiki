@@ -13,4 +13,6 @@
 
 ### Some nifty features (and gotchas) of gFTL
 
+### gFTL-shared - library of common gFTL containers with intrinsic types
+
 ### [FAQ](https://github.com/Goddard-Fortran-Ecosystem/gFTL/wiki/Frequently-asked-questions)
