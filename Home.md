@@ -13,4 +13,4 @@
 
 ### Some nifty features (and gotchas) of gFTL
 
-### FAQ
+### [FAQ](https://github.com/Goddard-Fortran-Ecosystem/gFTL/wiki/Frequently-asked-questions)
