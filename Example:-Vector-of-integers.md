@@ -29,7 +29,7 @@ end module IntegerVector_mod
 
 ```f90
 program IntegerVectorDriver
-   use IntegerVectorMod
+   use IntegerVector_mod
 
    type(IntegerVector), target :: primes
    type(IntegerVectorIterator) :: iter
