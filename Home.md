@@ -20,11 +20,21 @@
 * Linux
 * OS X
 
-### Some nifty features (and gotchas) of gFTL
-* containers of allocatable, pointer, and array types (oh my)
+### Nifty features
+* gFTL supports containers of elements that have POINTER or ALLOCATABLE attributes
+* gFTL supports containers of fixed size arrays
+* gFTL supports containers of deferred shape arrays
+* gFTL supports containers of (allocatable or pointer) polymorphic elements
+** pointers to elements in such containers are _robust_ even on insertion and deletion of (other) elements
 * Robust pointers with polymorphic elements
 * Known compiler bugs
 * map
+
+### Gotchas
+* If you define a container in 2 locations, Fortran considers them separate types. _Even if spelled the exactly the same_.   So, if you want to share a container across multiple software components, be sure to declare it in some shared module that can be accessed accordingly.  (And see gFTL-shared below.)
+* Known compiler bugs
+* You need to `#define _alt` when using map containers.   This may change someday.
+
 ### gFTL-shared - library of common gFTL containers with intrinsic types
 
 ### [FAQ](https://github.com/Goddard-Fortran-Ecosystem/gFTL/wiki/Frequently-asked-questions)
